@@ -32,13 +32,13 @@
 
 **كما أعمل مع (Also Working With)**
 
-- Windows Internals (داخلية ويندوز)
-- Windows Registry (ريجستري ويندوز)
-- PowerShell (باورشيل)
-- Batch (باتش)
-- PySide6 (بايسايد 6)
-- Qt (كيو تي)
-- GitHub Actions (أكشنز جيت هب)
+* Windows Internals (داخلية ويندوز)
+* Windows Registry (ريجستري ويندوز)
+* PowerShell (باورشيل)
+* Batch (باتش)
+* PySide6 (بايسايد 6)
+* Qt (كيو تي)
+* GitHub Actions (أكشنز جيت هب)
 
 ---
 
@@ -97,7 +97,7 @@
 
 # 💬 مجتمع ديسكورد (Discord Community)
 
-<a href="[https://discord.gg/YZuzY8Mf2v](https://discord.gg/4JhE6dDawh)">
+<a href="https://discord.gg/4JhE6dDawh">
 <img src="https://img.shields.io/badge/Discord-Join%20Server%20%2F%20انضم%20للسيرفر-5865F2?style=for-the-badge&logo=discord&logoColor=white"/>
 </a>
 
