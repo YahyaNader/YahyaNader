@@ -136,7 +136,7 @@
 <a href="https://discord.gg/4JhE6dDawh" target="_blank">
   <img src="https://img.shields.io/badge/Discord-Join%20Server-%235865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
 </a>
-<a href="mailto:your-email@example.com" target="_blank">
+<a href="mailto:gandor2512011@gmail.com" target="_blank">
   <img src="https://img.shields.io/badge/Email-Contact%20Me-%23D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
 </a>
 
