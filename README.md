@@ -1,10 +1,16 @@
 <div align="center">
 
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=28&duration=2500&pause=1000&color=00E5FF&center=true&vCenter=true&width=900&lines=Windows+Optimization+Developer;Python+Developer;Registry+Engineering+Expert;Gaming+Performance+Specialist;PySide6+Desktop+Applications;Welcome+to+my+GitHub+Hub!+🚀" alt="Typing SVG" />
+  <!-- بانر سيبراني تقني متحرك -->
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00e5ff,100:7b68ee&height=180&section=header&text=Welcome%20To%20My%20Cyber%20Universe&fontSize=30&fontColor=ffffff&fontAlignY=38&animation=fadeIn&font=JetBrains+Mono" width="100%" />
 
-  <p>
+  <br>
+
+  <!-- سطر التخصصات المتحرك -->
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=26&duration=2500&pause=1000&color=00E5FF&center=true&vCenter=true&width=900&lines=Windows+Performance+Architect;Python+%26+PySide6+Developer;Registry+Engineering+Master;Ultimate+Gaming+Optimizer;Pushing+The+Limits+Of+Windows+10%2F11+🚀" alt="Typing SVG" />
+
+  <p style="margin-top: 15px;">
     <img src="https://komarev.com/ghpvc/?username=YahyaNader&label=Profile%20Views%20%2F%20عدد%20الزوار&color=00e5ff&style=for-the-badge" alt="Profile Views" />
-    <img src="https://img.shields.io/github/followers/YahyaNader?color=00e5ff&label=Followers&style=for-the-badge" alt="Followers" />
+    <img src="https://img.shields.io/github/followers/YahyaNader?color=7b68ee&label=Followers&style=for-the-badge" alt="Followers" />
     <img src="https://img.shields.io/badge/Status-Available%20for%20Projects-success?style=for-the-badge" alt="Status" />
   </p>
 
@@ -14,13 +20,13 @@
 
 ## 👨‍💻 من أنا | About Me
 
-مرحباً، أنا **يحيى نادر** 👋
-مطور برمجيات ومهندس أنظمة متخصص في استخراج أقصى أداء ممكن من نظام التشغيل **Windows**، بناء أدوات سطح مكتب احترافية، وتطوير حلول هندسية متقدمة للريجستري والألعاب.
+مرحباً، أنا **يحيى نادر** 👋  
+مهندس برمجيات ومختص في **هندسة أنظمة ويندوز (Windows Internals)** واستخراج أقصى قوة أداء خفية من العتاد. أركز على تطوير أدوات سطح مكتب فائقة السرعة، بناء حلول متقدمة للريجستري، وتصميم بيئات تشغيل خالية تماماً من الـ Bloatware لتوفير أفضل تجربة ألعاب واستخدام ممكنة.
 
-* 💻 **المجال الأساسي:** تطوير أدوات تحسين ويندوز وهندسة الريجستري.
-* ⚡ **الخبرات:** Windows Internals, PowerShell, Batch, PySide6 & Qt.
-* 🎮 **الألعاب:** خبـير في تقليل الـ Latency ورفع أداء الألعاب (Gaming Optimization).
-* 📺 **صانع محتوى:** أنشر شروحات وتقنيات متقدمة عبر قناتي على اليوتيوب.
+* 💻 **المجال الأساسي:** هندسة نظام التشغيل ويندوز، إدارة الريجستري، وتطوير أدوات الأداء (Optimization Tools).
+* ⚡ **الخبرات البرمجية:** Python, PySide6, Qt Framework, PowerShell, Batch, & Windows Internals.
+* 🎮 **تخصص الألعاب:** خبير في خفض الـ Latency، إزالة الاختناقات (Bottlenecks)، ورفع الـ FPS للألعاب التنافسية.
+* 📺 **صانع محتوى:** أنشر أقوى الشروحات التقنية والأدوات المتقدمة عبر قناتي على اليوتيوب ومجتمع ديسكورد.
 
 ---
 
@@ -29,42 +35,41 @@
 <div align="center">
 
 ### ⚙️ اللغات والأدوات الأساسية
-<img src="https://skillicons.dev/icons?i=python,git,github,vscode,visualstudio,powershell,cpp" alt="Tech Stack" />
+<img src="https://skillicons.dev/icons?i=python,git,github,vscode,visualstudio,powershell,cpp,windows" alt="Tech Stack" />
 
-### 🧠 التخصصات التقنية والأنظمة
 </div>
 
-| التصنيف | التقنيات والمهارات |
+| التصنيف التقني | الأدوات والمهارات المتقدمة |
 | :--- | :--- |
-| **Windows & Systems** | Windows Internals, Windows Registry Engineering, Advanced Tweaking, PowerShell, Batch Scripting |
-| **Desktop Development** | Python, PySide6, Qt Framework, UI/UX Optimization |
-| **Gaming & Performance** | Gaming Performance Optimization, Latency Reduction, FPS Boost |
-| **Automation & CI/CD** | GitHub Actions, Git Workflows |
+| **Windows Systems** | Windows Internals, Windows Registry Engineering, Advanced Tweaking, PowerShell, Batch Scripting |
+| **Desktop Development** | Python, PySide6, Qt Framework, Modern UI/UX Optimization |
+| **Gaming & Performance** | Input Lag Reduction, FPS Boost, Kernel Tweaking, GPU & CPU Optimization |
+| **Automation & DevOps** | GitHub Actions, Git Workflows, CI/CD Pipelines |
 
 ---
 
 ## 🚀 المشاريع المميزة | Featured Projects
 
-> أدوات برمجية متقدمة تم تطويرها خصيصاً لرفع كفاءة وأمان أجهزة الويندوز والألعاب.
+> أدوات برمجية متقدمة تم تطويرها وهندستها خصيصاً لتحطيم قيود الأداء ورفع كفاءة الويندوز والألعاب.
 
 <div align="center">
 
-| المشروع | الوصف التقني | الحالة |
+| المشروع التقني | الوصف البرمجي والهندسي | الحالة |
 | :--- | :--- | :--- |
-| **⚡ Yahia Ultimate Windows Optimizer** | الأداة الشاملة لتحسين أداء ويندوز وإزالة الـ Bloatware. | 🔥 متوفر |
-| **🛡 Yahia OS Shield** | درع حماية وتعديل سياسات النظام بأمان تام. | 🛡 حصري |
-| **⚡ APEX MATRIX** | منصة أداء متطورة لهندسة النظام والألعاب. | 🚀 متطور |
-| **⚡ Yahia Turbo Beast** | أداة كسر حدود أداء الألعاب والرسومات. | 🎮 عالي الأداء |
-| **🧹 Yahia7X PC Cleaner** | منظف ذكي لتفريغ المساحات وإصلاح الأخطاء. | 💡 فعال |
-| **💻 Ultimate Snipping Studio Pro 2026** | استوديو تصوير واقتصاص الشاشة الاحترافي بـ PySide6. | ✨ إصدار 2026 |
-| **⚡ Yahia Power Tweaker Pro** | تطبيق مخصص لتعديلات الطاقة والـ Registry المتقدمة. | ⚙️ احترافي |
-| **🎮 Gaming Optimization Suite** | مجموعة متكاملة لضبط إعدادات كروت الشاشة والنظام للألعاب. | 🕹 شائع |
+| **⚡ Yahia Ultimate Windows Optimizer** | الأداة الشاملة لتحسين أداء ويندوز، حذف الـ Bloatware، وضبط النظام بدقة. | 🔥 **متوفر الآن** |
+| **🛡 Yahia OS Shield** | درع حماية متطور وتعديل سياسات الأمان والخصوصية بأمان تام. | 🛡 **حصري** |
+| **⚡ APEX MATRIX** | منصة أداء ذكية متطورة لهندسة النظام وخفض استهلاك الرامات. | 🚀 **متطور** |
+| **⚡ Yahia Turbo Beast** | أداة كسر حدود أداء الألعاب، معالجة الـ Stuttering، وتعظيم سرعة المعالج. | 🎮 **عالي الأداء** |
+| **🧹 Yahia7X PC Cleaner** | منظف ذكي لتفريغ المساحات العمياء وإصلاح أخطاء النظام المتراكمة. | 💡 **فعال للغاية** |
+| **💻 Ultimate Snipping Studio Pro 2026** | استوديو تصوير واقتصاص الشاشة الاحترافي المبني بمكتبة PySide6. | ✨ **إصدار 2026** |
+| **⚡ Yahia Power Tweaker Pro** | تطبيق مخصص لتعديلات خطوط الطاقة الخفية والـ Registry المتقدم. | ⚙️ **احترافي** |
+| **🎮 Gaming Optimization Suite** | مجموعة متكاملة لضبط إعدادات كروت الشاشة والشبكة للألعاب التنافسية. | 🕹 **شائع** |
 
 </div>
 
 ---
 
-## 🏆 منتجاتي وحلولي | My Products
+## 🏆 منتجاتي وحلولي البرمجية | My Products
 
 <div align="center">
 
@@ -85,8 +90,13 @@
 ## 📈 إحصائيات جيت هب | GitHub Stats
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YahyaNader&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YahyaNader&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api?username=YahyaNader&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YahyaNader&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages" />
+</div>
+
+<div align="center" style="margin-top: 15px;">
+  <!-- رسم بياني لنشاط الحساب (Activity Graph) -->
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=YahyaNader&theme=tokyo-night&hide_border=true&area=true&custom_title=GitHub%20Activity%20Graph" alt="Activity Graph" />
 </div>
 
 ---
@@ -109,10 +119,10 @@
 
 ## 🎯 التركيز الحالي | Current Focus
 
-- 🚀 تطوير الجيل القادم من برامج تحسين ونظام التشغيل ويندوز.
-- ⚡ هندسة وتطوير خوارزميات ريجستري أكثر أماناً واستقراراً.
-- 🖥 بناء تطبيقات سطح مكتب قوية باستخدام `PySide6` و `Qt`.
-- 🎮 التركيز على تقليل التأخير (Input Lag) ورفع فريمات الألعاب.
+- 🚀 تطوير الجيل القادم من برامج تحسين وهندسة نظام التشغيل ويندوز (Windows 11 Optimization).
+- ⚡ ابتكار خوارزميات ريجستري أكثر أماناً لتعزيز الاستقرار العام للجهاز.
+- 🖥 بناء تطبيقات سطح مكتب احترافية وفائقة السرعة باستخدام `PySide6` و `Qt`.
+- 🎮 التركيز المطلق على القضاء على الـ Input Lag ورفع معدل الإطارات في الألعاب الثقيلة.
 
 ---
 
@@ -137,4 +147,7 @@
 <div align="center">
   <h3>شكراً لزيارة ملفي الشخصي ❤️ | Thanks for visiting my profile!</h3>
   <p><i>"Building better performance, one tweak at a time."</i></p>
+  
+  <!-- بانر سفلي سيبراني -->
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=100:00e5ff,0:7b68ee&height=100&section=footer&fontColor=ffffff" width="100%" />
 </div>
